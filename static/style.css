@@ -1,0 +1,86 @@
+/* General styling */
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin-top: 50px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    transition: background 0.5s ease;
+}
+input {
+    padding: 10px;
+    font-size: 16px;
+}
+button {
+    padding: 10px 15px;
+    font-size: 16px;
+}
+h2 {
+    margin-top: 20px;
+}
+p {
+    font-size: 18px;
+}
+
+/* Weather-specific backgrounds */
+body.Clear {
+    background-image: url('https://images.unsplash.com/photo-1501973801540-537f08ccae7b'); /* sunny */
+    color: black;
+}
+body.Clouds {
+    background-image: url('https://images.unsplash.com/photo-1499346030926-9a72daac6c63'); /* cloudy */
+    color: white;
+}
+body.Rain {
+    background-image: url('https://images.unsplash.com/photo-1501594907352-04cda38ebc29'); /* rainy */
+    color: white;
+}
+body.Drizzle {
+    background-image: url('https://images.unsplash.com/photo-1496284045406-d3e0b918d2f3'); /* light rain/drizzle */
+    color: white;
+}
+body.Thunderstorm {
+    background-image: url('https://images.unsplash.com/photo-1501594907352-04cda38ebc29'); /* storm */
+    color: white;
+}
+body.Snow {
+    background-image: url('https://images.unsplash.com/photo-1600087684983-c7ff9fc8893f'); /* snowy */
+    color: black;
+}
+body.Mist {
+    background-image: url('https://images.unsplash.com/photo-1502082553048-f009c37129b9'); /* mist/fog */
+    color: white;
+}
+body.Smoke {
+    background-image: url('https://images.unsplash.com/photo-1517832207067-4db24a2ae47c'); /* smoke */
+    color: white;
+}
+body.Haze {
+    background-image: url('https://images.unsplash.com/photo-1502082553048-f009c37129b9'); /* haze */
+    color: white;
+}
+body.Dust {
+    background-image: url('https://images.unsplash.com/photo-1618477223670-0b2c431f3f20'); /* dust */
+    color: white;
+}
+body.Fog {
+    background-image: url('https://images.unsplash.com/photo-1502082553048-f009c37129b9'); /* fog */
+    color: white;
+}
+body.Sand {
+    background-image: url('https://images.unsplash.com/photo-1590487980803-d8a1786e2cb5'); /* sandstorm */
+    color: white;
+}
+body.Ash {
+    background-image: url('https://images.unsplash.com/photo-1604778755510-9459be1efbe4'); /* volcanic ash */
+    color: white;
+}
+body.Squall {
+    background-image: url('https://images.unsplash.com/photo-1501973801540-537f08ccae7b'); /* squall wind */
+    color: white;
+}
+body.Tornado {
+    background-image: url('https://images.unsplash.com/photo-1501594907352-04cda38ebc29'); /* tornado */
+    color: white;
+}
